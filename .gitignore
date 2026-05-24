@@ -1,0 +1,22 @@
+# Build artifacts (Keil MDK)
+*.o
+*.crf
+*.d
+*.axf
+*.hex
+*.map
+*.htm
+*.lnp
+*.dep
+*.lst
+*.sct
+*.dbgconf
+*.uvguix.*
+
+# Backup files
+*.bak
+Core/**/Backup/
+
+# OS
+Thumbs.db
+.DS_Store
